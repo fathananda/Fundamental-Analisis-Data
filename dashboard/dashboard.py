@@ -205,8 +205,10 @@ with tab1:
         st.pyplot(fig2)
 
     st.info(
-        "💡 **Insight:** Health & Beauty mendominasi jumlah order, "
-        "sementara Computers & Electronics unggul dari sisi revenue per transaksi."
+        "💡 **Insight:** **Bed Bath Table** mendominasi jumlah order (9.177 order), "
+        "namun dari sisi revenue **Health & Beauty** memimpin (R$ 1,22 juta). "
+        "Strategi berbeda diperlukan: optimalkan stok **Bed Bath Table** untuk volume, "
+        "dan kampanye promosi premium untuk **Health & Beauty** guna memaksimalkan pendapatan."
     )
 
     with st.expander("📊 Lihat Tabel Data Lengkap"):
